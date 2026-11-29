@@ -36,6 +36,4 @@ Sometimes, I write code, here is a far from exhaustive list of things I do, and 
 
 {{< break >}}
 
-This list isn't exhaustive, so its probably best to look at my [GitHub](https://github.com/8bitBlackMage) or get in touch if you want to discuss stuff in specific. 
-
-{{< contact >}}
+This list isn't exhaustive, so its probably best to look at my [GitHub](https://github.com/8bitBlackMage) or get in touch if you want to discuss stuff in specific.

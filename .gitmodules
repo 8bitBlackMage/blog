@@ -1,4 +1,4 @@
 
-[submodule "themes/re-terminal"]
-	path = themes/re-terminal
-	url = https://github.com/mirus-ua/hugo-theme-re-terminal.git
+[submodule "themes/hugo-theme-re-terminal"]
+	path = themes/hugo-theme-re-terminal
+	url = git@github.com:8bitBlackMage/hugo-theme-re-terminal.git

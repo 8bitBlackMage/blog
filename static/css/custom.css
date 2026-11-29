@@ -3,6 +3,9 @@
 .column {
   float: left;
   width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
 }
 
@@ -16,6 +19,7 @@
  .column img {
   width: 70%;
   height: 70%;
+
   }
 
 
@@ -51,8 +55,6 @@
     width: 100%;
     float: left;
    }
-
-
 }
 
 .imagecaption{
@@ -66,9 +68,27 @@
 }
 
 .social {
+
   margin: 2%;
-  width: 190px;
+
+  padding: 10px;
+  @media (min-width: 450px){
+  width: 200px;
   height: 50px;
+    .social-text {
+        padding-left: 10px;
+        display: flex;
+        float: right;
+    }
+  }
+  @media (max-width:449px)
+  {
+      width: 100px;
+      height: 50px;
+      .social-text{
+          display: none;
+      }
+  }
   justify-content: center;
 a:link {
       text-decoration: none;
@@ -93,4 +113,23 @@ a:active {
         color: var(--accent);
         margin-left: 5px;
     }
+}
+
+#statuscafe {
+    padding: .5em;
+    background-color: var(--background);
+    border: 2px dotted var(--accent);
+}
+#statuscafe-username {
+    margin-bottom: .5em;
+    color: var(--accent);
+}
+#statuscafe-content {
+    margin: 0 1em 0.5em 1em;
+}
+#statuscafe-credit{
+    margin: 0 1em 0.5em 2em;
+    font-size: 10px;
+    font-style: itallic;
+    color: var(--accent);
 }
