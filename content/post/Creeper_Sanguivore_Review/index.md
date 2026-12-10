@@ -4,6 +4,12 @@ draft = false
 cover = "img/Creeper Review.png"
 description = "my updated thoughts on Creeper's last album"
 date = 2025-06-06T10:13:47+01:00    
+categories = [
+    "Music"
+]
+tags = [
+"Music", "Albums"
+]
 +++
 
 (This was originally written on my tumblr blog a little while ago, with Creeper announcing their new record Sanguivore 2: Mistress of Death, I thought it would be worth remastering it)

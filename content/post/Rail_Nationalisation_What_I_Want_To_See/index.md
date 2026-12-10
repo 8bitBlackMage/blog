@@ -9,10 +9,10 @@ categories = [
     "Transport"
 ]
 tags = [
-    "trains",
-    "politics",
-    "travel",
-    "transport",
+    "Trains",
+    "Politics",
+    "Travel",
+    "Transport",
 ]
 +++
 

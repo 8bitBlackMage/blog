@@ -7,7 +7,7 @@ categories = [
     "Computing"
 ]
 tags = [
-  "life", "programming","mental health"
+  "Life", "Programming","Mental Health"
 ]
 +++
 

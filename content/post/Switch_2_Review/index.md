@@ -5,6 +5,12 @@ cover = "img/Switch 2 Review.png"
 description = "Initial Impressions of Nintendo's new console"
 date = 2025-06-07T10:13:47+01:00    
 socialshare = true
+categories = [
+    "Technology"
+]
+tags = [
+  "Gaming", "Technology", "Nintendo"
+]
 +++
 
 Its been just over of 8 years since Nintendo released the Nintendo Switch, a hybrid handheld/home console system that managed to make Nintendo a serious contender in the console space again after the mess of the Wii U. Now they are trying to continue this success with the direct successor console the Nintendo Switch 2. 

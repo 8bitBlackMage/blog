@@ -8,9 +8,9 @@ categories = [
     "Computing"
 ]
 tags = [
-    "linux",
-    "gaming",
-    "programming"
+    "Linux",
+    "Gaming",
+    "Programming"
 ]
 +++
 
